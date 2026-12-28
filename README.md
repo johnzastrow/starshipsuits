@@ -3,7 +3,7 @@
 Branding and public website for Tobi's **Starship Suits**, a fursuit-making studio
 
 Production: [starshipsuits.com](https://starshipsuits.com) — domain at Porkbun,
-hosted on Netlify. Neither is connected yet; see **Deployment** below.
+hosted on Netlify. Live; see **Deployment** below.
 
 ## Status
 
@@ -79,23 +79,22 @@ Then open <http://localhost:8000>.
 
 ## Deployment
 
-**Production — Netlify.** `netlify.toml` is committed and complete. To go live:
+**Production — Netlify.** Live at [starshipsuits.com](https://starshipsuits.com),
+with DNS at Porkbun and HTTPS on. `www` redirects to the bare domain. Netlify is
+connected to this repository and reads `netlify.toml`; there is no build step.
 
-1. In Netlify, *Add new site → Import an existing project → GitHub*, and pick
-   `johnzastrow/starshipsuits`. Netlify reads `netlify.toml`; no build settings
-   need to be entered by hand. (Netlify's free tier deploys from private
-   repositories, so this repo does not have to be public.)
-2. Add the custom domain `starshipsuits.com` in *Domain management*.
-3. At Porkbun, point DNS at Netlify — see `docs/04-build-plan.html`.
-4. Let Netlify provision the Let's Encrypt certificate, then enable
-   *Force HTTPS*.
+**Every push to `main` publishes to the live site**, so review changes before
+merging.
 
-Every push to `main` then deploys; pull requests get deploy previews.
+**Staging — GitHub Pages.** The "Deploy staging to Pages" workflow also runs on
+every push to `main` and publishes to
+<https://johnzastrow.github.io/starshipsuits/>. It updates alongside production,
+not ahead of it, so it is a second copy rather than a place to approve changes.
 
-**Staging — GitHub Pages.** Currently **disabled**. Pages is unavailable for
-private repositories on a free plan, so the workflow fails at `configure-pages`.
-Once this repository is public: set *Settings → Pages → Source* to
-"GitHub Actions", then `gh workflow enable "Deploy staging to Pages"`.
+**Caching.** Fonts are cached for a year. Pages and the stylesheet are checked
+for updates on every visit, so changes appear straight away. The `?v=2` on the
+stylesheet links was a one-time step to replace copies cached under an earlier
+one-year rule; it does not need raising for each change.
 
 ## Security notes
 
