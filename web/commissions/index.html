@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!--
+      Staging CSP, for GitHub Pages, which cannot set HTTP response headers.
+      In production Netlify sets the real headers from netlify.toml.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <title>Commissions - Starship Suits</title>
+    <meta name="description" content="How a Starship Suits commission works, and the reference sheet and measurements to have ready." />
+    <meta name="theme-color" content="#f3ede3" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Commissions - Starship Suits" />
+    <meta property="og:description" content="How a Starship Suits commission works, and the reference sheet and measurements to have ready." />
+    <meta property="og:url" content="https://starshipsuits.com/commissions/" />
+    <link rel="canonical" href="https://starshipsuits.com/commissions/" />
+
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/fonts/archivo-latin-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="manifest">
+        <a href="../">Starship Suits</a>
+        <nav class="spacer" aria-label="Site">
+          <a href="../prices/">Prices</a>
+          <a href="../commissions/" aria-current="page">Commissions</a>
+          <a href="../terms/">Terms</a>
+        </nav>
+        <span>Est. 2023</span>
+      </header>
+
+      <main class="page">
+        <h1 class="page-title">Commis&shy;sions<span class="b">.</span></h1>
+        <p class="lede">
+          Every suit is made to measure, one at a time. Here is how a commission works and
+          what you will need to send.
+        </p>
+
+        <div class="stub">
+          <div>
+            <b>Commissions</b>
+            <p>Not yet open</p>
+          </div>
+          <div>
+            <b>Quotes</b>
+            <p>Opening soon</p>
+          </div>
+        </div>
+
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><b>Choose what you want.</b> Pick a commission type and any add-ons from the <a href="../prices/">price list</a>.</li>
+          <li><b>Request a quote.</b> Fill in the quote form with your username, your choices and your reference sheet. You get an estimated price back.</li>
+          <li><b>Pay the deposit.</b> A 40 or 50 percent deposit holds your slot; work starts once it is paid.</li>
+          <li><b>Send your measurements.</b> Exactly what is needed depends on the parts you order - see below.</li>
+          <li><b>Pay the balance.</b> The rest is due within two to three weeks of the deposit, or on the plan you agreed.</li>
+        </ol>
+
+        <h2>What to have ready</h2>
+        <ul>
+          <li><b>A reference sheet</b> of your character. Up to five images.</li>
+          <li><b>For a head:</b> accurate measurements around your head and face - around the top of your head, and from the top of your forehead to the bottom of your chin.</li>
+          <li><b>For arm sleeves:</b> your arm length, from the top of your shoulder to your wrist.</li>
+          <li>
+            <b>For a bodysuit or fullsuit:</b> an accurate duct-tape dummy (DTD). Stand straight -
+            no leaning forwards or backwards. The tape must reach all the way down to your
+            ankles and wrists, and cover every surface, with no plastic wrap or painter's suit
+            showing through.
+          </li>
+        </ul>
+
+        <!--
+          TODO when commissions open: change the two status cells above, and replace this
+          note with the live quote form link:
+          https://docs.google.com/forms/d/e/1FAIpQLSf-sZYw_e0Hqiooy-TpFt2mi575dbi3HiScK4jdCwvqjliHeg/viewform
+          A plain link needs no CSP change; embedding the form in an iframe would.
+        -->
+        <div class="note">
+          <p>
+            <b>The quote form opens when commissions open.</b> Until then, start on your
+            reference sheet and measurements so you are ready on day one.
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <footer class="foot">
+      <span>&copy; 2026 Starship Suits, by Laiko</span>
+      <a class="spacer" href="../terms/">Terms</a>
+      <span>starshipsuits.com</span>
+    </footer>
+  </body>
+</html>
