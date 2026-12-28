@@ -7,7 +7,8 @@ hosted on Netlify. Neither is connected yet; see **Deployment** below.
 
 ## Status
 
-A single coming-soon page, live-ready. Built in **Direction A, "Mission Patch"**
+A coming-soon landing page plus three inner pages, live-ready. Built in
+**Direction A, "Mission Patch"**
 from `docs/02-visual-directions.html` — chosen because it is the one direction
 that works before the studio has professional photography.
 
@@ -15,9 +16,20 @@ Direction A is not locked in. Everything visual is a CSS custom property in
 `:root` plus one `@font-face` block, so moving to Direction B or C is a token
 swap rather than a rewrite.
 
+| Page | Status |
+| --- | --- |
+| `/` | Coming soon, with starting prices and links to the inner pages |
+| `/prices/` | Commission types, single parts, add-ons and payment terms, taken from the studio's quote form (December 2026) |
+| `/commissions/` | How a commission works and what to send; status "Not yet open". The quote-form link is in an HTML comment, ready to switch on |
+| `/terms/` | Prices, payment and measurement terms. **Draft:** refunds and cancellation, build times, shipping, repairs and photo/character rights are still to be written |
+
+Prices change in one place per page: the tables in `web/prices/index.html`, the
+three starting prices on the home page, and the payment terms repeated on
+`/terms/`. Keep them in step with the quote form.
+
 Not yet done: the real contact route (deliberately left out rather than
-invented — see the comment in `web/index.html`), and the remaining six pages
-specified in `docs/03-site-architecture.html`.
+invented — see the comment in `web/index.html`), and the portfolio, queue and
+about pages specified in `docs/03-site-architecture.html`.
 
 ## Planning documents
 
@@ -33,6 +45,9 @@ Netlify config (`publish = "web"`) and the Pages workflow stage `web/` only.
 ```
 web/                  the site - everything Netlify publishes
   index.html          landing page
+  prices/             base prices, add-ons, payment
+  commissions/        how to commission, what to send
+  terms/              terms of service (draft)
   assets/css/         stylesheets
 netlify.toml          publish dir, security headers, cache policy
 docs/                 internal planning documents - not published

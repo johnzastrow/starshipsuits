@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!--
+      Staging CSP, for GitHub Pages, which cannot set HTTP response headers.
+      In production Netlify sets the real headers from netlify.toml.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <title>Prices - Starship Suits</title>
+    <meta name="description" content="Starship Suits base prices: heads from $1,800, partials from $2,200, fullsuits from $4,200, plus add-ons and payment plans." />
+    <meta name="theme-color" content="#f3ede3" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Prices - Starship Suits" />
+    <meta property="og:description" content="Starship Suits base prices: heads from $1,800, partials from $2,200, fullsuits from $4,200, plus add-ons and payment plans." />
+    <meta property="og:url" content="https://starshipsuits.com/prices/" />
+    <link rel="canonical" href="https://starshipsuits.com/prices/" />
+
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/fonts/archivo-latin-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="manifest">
+        <a href="../">Starship Suits</a>
+        <nav class="spacer" aria-label="Site">
+          <a href="../prices/" aria-current="page">Prices</a>
+          <a href="../commissions/">Commissions</a>
+          <a href="../terms/">Terms</a>
+        </nav>
+        <span>Est. 2023</span>
+      </header>
+
+      <main class="page">
+        <h1 class="page-title">Prices<span class="b">.</span></h1>
+        <p class="lede">
+          Base prices for every commission. Your final quote may be higher depending on
+          the complexity of your character and design.
+        </p>
+
+        <h2>Suits and partials</h2>
+        <table class="prices">
+          <thead><tr><th scope="col">Commission</th><th scope="col">Includes</th><th scope="col" class="amount">From</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Head</th><td class="what">Head only</td><td class="amount">$1,800</td></tr>
+            <tr><th scope="row">Mini partial</th><td class="what">Head, hand paws and tail</td><td class="amount">$2,200</td></tr>
+            <tr><th scope="row">Full partial</th><td class="what">Head, hand paws, feet paws, tail and arm sleeves</td><td class="amount">$2,700</td></tr>
+            <tr><th scope="row">Bodysuit, plantigrade</th><td class="what">Bodysuit only</td><td class="amount">$2,000</td></tr>
+            <tr><th scope="row">Bodysuit, digitigrade</th><td class="what">Bodysuit only, with digitigrade padding</td><td class="amount">$2,500</td></tr>
+            <tr><th scope="row">Fullsuit, plantigrade</th><td class="what">Head, bodysuit, hand paws, feet paws and tail</td><td class="amount">$4,200</td></tr>
+            <tr><th scope="row">Fullsuit, digitigrade</th><td class="what">As plantigrade, with digitigrade padding</td><td class="amount">$4,700</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Single parts</h2>
+        <table class="prices">
+          <thead><tr><th scope="col">Part</th><th scope="col">Notes</th><th scope="col" class="amount">From</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Hand paws</th><td class="what">Pair</td><td class="amount">$300</td></tr>
+            <tr><th scope="row">Feet paws</th><td class="what">Pair</td><td class="amount">$200</td></tr>
+            <tr><th scope="row">Arm sleeves</th><td class="what">Pair</td><td class="amount">$200</td></tr>
+            <tr><th scope="row">Tail</th><td class="what">Nub length; longer tails are an add-on</td><td class="amount">$100</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Add-ons</h2>
+        <p>
+          Pick only the extras you want. Want something that is not listed? Add it to
+          your quote request - trying new things is part of the fun.
+        </p>
+        <div class="addons">
+          <section>
+            <h3>Head</h3>
+            <table class="prices">
+              <tbody>
+                <tr><td>Pickable nose</td><td class="amount">Free</td></tr>
+                <tr><td>Eyelids</td><td class="amount">$25</td></tr>
+                <tr><td>Changeable hair tufts, each</td><td class="amount">$40</td></tr>
+                <tr><td>Spikes, feathers, horns, antlers or antennae</td><td class="amount">$40</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <section>
+            <h3>Hand paws</h3>
+            <table class="prices">
+              <tbody>
+                <tr><td>Five fingers</td><td class="amount">$40</td></tr>
+                <tr><td>Claws</td><td class="amount">$25</td></tr>
+                <tr><td>Finger escapes</td><td class="amount">$50</td></tr>
+                <tr><td>Lining</td><td class="amount">$20</td></tr>
+                <tr><td>Spikes, feathers and similar</td><td class="amount">$40</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <section>
+            <h3>Feet paws</h3>
+            <table class="prices">
+              <tbody>
+                <tr><td>Dewclaw</td><td class="amount">$15</td></tr>
+                <tr><td>Claws</td><td class="amount">$25</td></tr>
+                <tr><td>Indoor</td><td class="amount">$75</td></tr>
+                <tr><td>Digitigrade</td><td class="amount">$50</td></tr>
+                <tr><td>Sock paw</td><td class="amount">$50</td></tr>
+                <tr><td>Laiko style</td><td class="amount">$50</td></tr>
+                <tr><td>Spikes, feathers and similar</td><td class="amount">$40</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <section>
+            <h3>Tail</h3>
+            <table class="prices">
+              <tbody>
+                <tr><td>Nub length</td><td class="amount">Base price</td></tr>
+                <tr><td>Two feet</td><td class="amount">+$30</td></tr>
+                <tr><td>Three feet</td><td class="amount">+$50</td></tr>
+                <tr><td>Four feet</td><td class="amount">+$75</td></tr>
+                <tr><td>Five feet</td><td class="amount">+$150</td></tr>
+                <tr><td>Curl tail</td><td class="amount">+$60</td></tr>
+                <tr><td>Spikes, feathers and similar</td><td class="amount">$40</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <section>
+            <h3>Arm sleeves</h3>
+            <table class="prices">
+              <tbody>
+                <tr><td>Lined</td><td class="amount">$30</td></tr>
+                <tr><td>Button to paws</td><td class="amount">$30</td></tr>
+                <tr><td>Elbow tufts</td><td class="amount">$20</td></tr>
+                <tr><td>Spikes, feathers and similar</td><td class="amount">$40</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <section>
+            <h3>Bodysuit</h3>
+            <table class="prices">
+              <tbody>
+                <tr><td>Zipper feet</td><td class="amount">$100</td></tr>
+                <tr><td>Pockets</td><td class="amount">$25</td></tr>
+                <tr><td>Zip-on tail</td><td class="amount">$75</td></tr>
+                <tr><td>Button to paws</td><td class="amount">$30</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <section>
+            <h3>Props</h3>
+            <table class="prices">
+              <tbody>
+                <tr><td>Joint</td><td class="amount">$10</td></tr>
+                <tr><td>Star plush</td><td class="amount">$10</td></tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+
+        <h2>Payment</h2>
+        <ul>
+          <li><b>Payment methods:</b> Venmo or Cash App.</li>
+          <li><b>Deposit:</b> 40 or 50 percent of the total, paid before work on your suit starts.</li>
+          <li><b>Payment plans:</b> 50/50, 40/60, 60/40 or 50/25/25. Ask if you need a different split.</li>
+          <li><b>Timing:</b> the rest is due within two to three weeks of the deposit. Plans run one to two months at most, depending on the commission.</li>
+        </ul>
+
+        <div class="note">
+          <p>
+            <b>Commissions are not open yet.</b> These prices are published so you can plan
+            ahead. Shipping costs will be listed here before commissions open. See
+            <a href="../commissions/">Commissions</a> for what to prepare and
+            <a href="../terms/">Terms</a> for the full conditions.
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <footer class="foot">
+      <span>&copy; 2026 Starship Suits, by Laiko</span>
+      <a class="spacer" href="../terms/">Terms</a>
+      <span>starshipsuits.com</span>
+    </footer>
+  </body>
+</html>
