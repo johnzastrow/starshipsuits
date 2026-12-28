@@ -146,47 +146,42 @@ body::before {
   gap: var(--s3);
 }
 
-/* Mission patch. Built from stacked radial gradients so it needs no image
-   file and stays crisp at any size. */
+/* Mission patch: the Laiko sketch inside a double ring. */
 .patch {
-  width: clamp(8rem, 22vw, 11.5rem);
+  position: relative;
+  width: clamp(9.5rem, 26vw, 13rem);
   aspect-ratio: 1;
+  margin: 10px; /* room for the outer ring, which is a box-shadow */
   border-radius: 50%;
   border: 3px solid var(--ink);
-  display: grid;
-  place-items: center;
-  text-align: center;
-  background:
-    radial-gradient(circle at 50% 118%, var(--pink) 0 42%, transparent 42%),
-    radial-gradient(circle at 50% 32%, var(--orange) 0 24%, transparent 24%),
-    var(--bone);
+  background: var(--bone);
   box-shadow:
     0 0 0 7px var(--bone),
     0 0 0 10px var(--ink);
 }
 
-.patch span {
-  font-family: var(--mono);
-  font-size: 0.55rem;
-  font-weight: 700;
-  line-height: 1.8;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+/* Sized by height so the whole sketch stays inside the circle. Positioned
+   absolutely because an in-flow image would stretch the circle into an oval. */
+.patch img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: auto;
+  height: 80%;
 }
 
+/* Hand-drawn lettering. The image's alt text supplies the heading's name.
+   Its pink is fine here: every letter has an ink outline. */
 .wordmark {
   margin: 0;
-  font-variation-settings: "wdth" 112, "wght" 900;
-  font-size: clamp(2.6rem, 11vw, 6rem);
-  line-height: 0.88;
-  letter-spacing: -0.035em;
-  text-transform: uppercase;
+  width: min(100%, 36rem);
+  line-height: 0;
 }
 
-/* Orange is legible here only because this is very large display type. */
-.wordmark .b {
+.wordmark img {
   display: block;
-  color: var(--orange);
+  width: 100%;
+  height: auto;
 }
 
 .tagline {
